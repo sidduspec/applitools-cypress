@@ -1,0 +1,44 @@
+{
+  "homaPageDesktop": {
+    "url": "/",
+    "width": 1440,
+    "height": 9419,
+    "designName": "Home-Page",
+    "auth": false
+  },
+  "homePageMobile": {
+    "url": "/",
+    "width": 390,
+    "height": 9894,
+    "designName": "Home Page - Patient Page",
+    "auth": false
+  },
+  "aboutUsMobile": {
+    "url": "/patient",
+    "width": 390,
+    "height": 8982,
+    "designName": "Home Page - About Us",
+    "auth": false
+  },
+  "aboutUsDesktop": {
+    "url": "/patient",
+    "width": 1440,
+    "height": 9706,
+    "designName": "ABOUT US",
+    "auth": false
+  },
+  "hcpMobile": {
+    "url": "/hcp",
+    "width": 390,
+    "height": 7923,
+    "designName": "HCP Page",
+    "auth": false
+  },
+  "hcpDesktop": {
+    "url": "/hcp",
+    "width": 1440,
+    "height": 8183,
+    "designName": "HCP Page",
+    "auth": false
+  }
+}

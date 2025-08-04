@@ -1,0 +1,17 @@
+{
+  "name": "applitools-cypress",
+  "version": "1.0.0",
+  "description": "To run visual regression",
+  "main": "index.js",
+  "scripts": {
+    "baseline": "cypress run --env mode=baseline",
+    "compare": "cypress run --env mode=compare"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@applitools/eyes-cypress": "^3.53.2",
+    "cypress": "^12.17.3",
+    "dotenv": "^17.2.1"
+  }
+}

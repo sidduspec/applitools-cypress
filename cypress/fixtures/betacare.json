@@ -1,0 +1,275 @@
+{
+  "homepageDesktop": {
+    "url": "/",
+    "width": 1920,
+    "height": 4252,
+    "designName": "v2-Home",
+    "auth": true
+  },
+  "homepageTab": {
+    "url": "/",
+    "width": 768,
+    "height": 4596,
+    "designName": "v2-Home",
+    "auth": false
+  },
+  "homepageMobile": {
+    "url": "/",
+    "width": 390,
+    "height": 4394,
+    "designName": "v2-Home",
+    "auth": false
+  },
+  "Login": {
+    "url": "/user/login",
+    "width": 1920,
+    "height": 1660,
+    "designName": "v2-Login",
+    "auth": false
+  },
+  "LoginTab": {
+    "url": "/user/login",
+    "width": 768,
+    "height": 1380,
+    "designName": "v2Tablet-Login",
+    "auth": false
+  },
+  "LoginMobile": {
+    "url": "/user/login",
+    "width": 390,
+    "height": 1635,
+    "designName": "v2Tablet-Login",
+    "auth": false
+  },
+  "AboutUs": {
+    "url": "/about-us",
+    "width": 1920,
+    "height": 5013,
+    "designName": "v2-About Us",
+    "auth": true
+  },
+  "AboutUsTab": {
+    "url": "/about-us",
+    "width": 768,
+    "height": 5643,
+    "designName": "v2-AboutUsTab",
+    "auth": true
+  },
+  "AboutUsMobile": {
+    "url": "/about-us",
+    "width": 390,
+    "height": 6908,
+    "designName": "v2-AboutUsMob",
+    "auth": true
+  },
+  "Register": {
+    "url": "/user/register",
+    "width": 1920,
+    "height": 2621,
+    "designName": "v2-Register",
+    "auth": false
+  },
+  "RegisterTab": {
+    "url": "/user/register",
+    "width": 768,
+    "height": 2242,
+    "designName": "v2Tablet-Register",
+    "auth": false
+  },
+  "RegisterMob": {
+    "url": "/user/register",
+    "width": 390,
+    "height": 2589,
+    "designName": "v2Tablet-Register",
+    "auth": false
+  },
+  "Loggedin": {
+    "url": "/logged-in",
+    "width": 1920,
+    "height": 1694,
+    "designName": "v2-Fachkreis-LOGGED IN",
+    "auth": true
+  },
+  "LoggedinTab": {
+    "url": "/logged-in",
+    "width": 768,
+    "height": 1840,
+    "designName": "v2-Fachkreis-LOGGED IN",
+    "auth": true
+  },
+  "LoggedinMob": {
+    "url": "/logged-in",
+    "width": 390,
+    "height": 2201,
+    "designName": "v2-Fachkreis-LOGGED IN",
+    "auth": true
+  },
+  "newsletter": {
+    "url": "/newsletter",
+    "width": 1920,
+    "height": 2201,
+    "designName": "v2-Newsletter-Abo",
+    "auth": true
+  },
+  "newsletterTab": {
+    "url": "/newsletter",
+    "width": 768,
+    "height": 1374,
+    "designName": "v2-Newsletter-Abo",
+    "auth": true
+  },
+  "newsletterMob": {
+    "url": "/newsletter",
+    "width": 390,
+    "height": 1577,
+    "designName": "v2-Newsletter-Abo",
+    "auth": true
+  },
+  "certificate": {
+    "url": "/zertifikate",
+    "width": 1920,
+    "height": 2405,
+    "designName": "v2-Zertifikate",
+    "auth": true
+  },
+  "certificateTab": {
+    "url": "/zertifikate",
+    "width": 768,
+    "height": 2477,
+    "designName": "v2Tablet-Zertifikate",
+    "auth": true
+  },
+  "certificateMob": {
+    "url": "/zertifikate",
+    "width": 390,
+    "height": 3360,
+    "designName": "v2Tablet-Zertifikate",
+    "auth": true
+  },
+  "profile": {
+    "url": "/user/2371/edit",
+    "width": 1920,
+    "height": 2471,
+    "designName": "v2-Profil",
+    "auth": true
+  },
+  "profileTab": {
+    "url": "/user/2371/edit",
+    "width": 768,
+    "height": 2166,
+    "designName": "v2Tablet-Profil",
+    "auth": true
+  },
+  "profileMob": {
+    "url": "/user/2371/edit",
+    "width": 390,
+    "height": 2593,
+    "designName": "v2Mobile-Profil",
+    "auth": true
+  },
+  "QuizStartPage": {
+    "url": "/quiz/1",
+    "width": 1920,
+    "height": 1953,
+    "designName": "v2-Test-Main",
+    "auth": true
+  },
+  "QuizStartPageTab": {
+    "url": "/quiz/1",
+    "width": 768,
+    "height": 1649,
+    "designName": "v2-Test-Main",
+    "auth": true
+  },
+  "QuizStartPageMob": {
+    "url": "/quiz/1",
+    "width": 390,
+    "height": 2041,
+    "designName": "v2-Test-Main",
+    "auth": true
+  },
+  "courseListingDesktop": {
+    "url": "/course-listing",
+    "width": 1920,
+    "height": 3396,
+    "designName": "v2-Fortbildung-Main",
+    "auth": true
+  },
+  "courseListingTab": {
+    "url": "/course-listing",
+    "width": 768,
+    "height": 3426,
+    "designName": "v2-Fortbildung-Main",
+    "auth": true
+  },
+  "courseListingMob": {
+    "url": "/course-listing",
+    "width": 390,
+    "height": 4803,
+    "designName": "v2-Fortbildung-Main",
+    "auth": true
+  },
+  "courseSingleDesktop": {
+    "url": "/courses/betreuungsverfugung",
+    "width": 1920,
+    "height": 3045,
+    "designName": "v2-Fortbildung-Singel",
+    "auth": true
+  },
+  "courseSingleTab": {
+    "url": "/courses/betreuungsverfugung",
+    "width": 768,
+    "height": 2720,
+    "designName": "v2-Fortbildung-Singel",
+    "auth": true
+  },
+  "courseSingeMob": {
+    "url": "/courses/betreuungsverfugung",
+    "width": 390,
+    "height": 3315,
+    "designName": "v2-Fortbildung-Singel",
+    "auth": true
+  },
+  "guidebookListDesk": {
+    "url": "/Ratgeber-Übersicht",
+    "width": 1920,
+    "height": 5549,
+    "designName": "v2-Ratgeber-Übersicht",
+    "auth": true
+  },
+  "guidebookListTab": {
+    "url": "/Ratgeber-Übersicht",
+    "width": 768,
+    "height": 6967,
+    "designName": "v2Tablet-Ratgeber-Übersicht",
+    "auth": true
+  },
+  "guidebookListMob": {
+    "url": "/Ratgeber-Übersicht",
+    "width": 390,
+    "height": 11455,
+    "designName": "v2Tablet-Ratgeber-Übersicht",
+    "auth": true
+  },
+  "guidebookSingleDesk": {
+    "url": "/guidebooks/adhs-soziales-2",
+    "width": 1920,
+    "height": 3905,
+    "designName": "v2-Ratgeber-Single",
+    "auth": true
+  },
+  "guidebookSingleTab": {
+    "url": "/guidebooks/adhs-soziales-2",
+    "width": 768,
+    "height": 4276,
+    "designName": "v2Tablet-Ratgeber-Single",
+    "auth": true
+  },
+  "guidebookSingleMob": {
+    "url": "/guidebooks/adhs-soziales-2",
+    "width": 390,
+    "height": 4327,
+    "designName": "v2Tablet-Ratgeber-Single",
+    "auth": true
+  }
+}

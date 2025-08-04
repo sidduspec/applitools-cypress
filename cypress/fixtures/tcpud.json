@@ -1,0 +1,372 @@
+{
+  "Homepage": {
+    "url": "/",
+    "designName": "Homepage",
+    "auth": false
+  },
+  "About": {
+    "url": "/about",
+    "designName": "About",
+    "auth": false
+  },
+  "Meetings": {
+    "url": "/meetings",
+    "designName": "Meetings",
+    "auth": false
+  },
+  "Water": {
+    "url": "/water",
+    "designName": "Water",
+    "auth": false
+  },
+  "Budget": {
+    "url": "/budget",
+    "designName": "Budget",
+    "auth": false
+  },
+  "Legislative_Affairs": {
+    "url": "/legislative-affairs",
+    "designName": "Legislative Affairs",
+    "auth": false
+  },
+  "Your_District_Engineering": {
+    "url": "/your-district/engineering",
+    "designName": "Your District Engineering",
+    "auth": false
+  },
+  "Sewer": {
+    "url": "/sewer",
+    "designName": "Sewer",
+    "auth": false
+  },
+  "Your_District_Human_Resources": {
+    "url": "/your-district/human-resources",
+    "designName": "Your District Human Resources",
+    "auth": false
+  },
+  "Waterrebates": {
+    "url": "/waterrebates",
+    "designName": "Waterrebates",
+    "auth": false
+  },
+  "Employee_Volunteer_Information": {
+    "url": "/employee-volunteer-information",
+    "designName": "Employee Volunteer Information",
+    "auth": false
+  },
+  "Utility_Services_Rates_And_Programs": {
+    "url": "/utility-services/rates-and-programs",
+    "designName": "Utility Services Rates And Programs",
+    "auth": false
+  },
+  "Watercustomers": {
+    "url": "/watercustomers",
+    "designName": "Watercustomers",
+    "auth": false
+  },
+  "Jobs": {
+    "url": "/jobs",
+    "designName": "Jobs",
+    "auth": false
+  },
+  "Utility_Services_Pay_Your_Water_Sewer_Bill": {
+    "url": "/utility-services/pay-your-water-sewer-bill",
+    "designName": "Utility Services Pay Your Water Sewer Bill",
+    "auth": false
+  },
+  "District_Projects_Capital_Improvement_Projects_Tahoe_City_Golf_Course_Irrigation_Replacement": {
+    "url": "/district-projects/capital-improvement-projects/tahoe-city-golf-course-irrigation-replacement",
+    "designName": "District Projects Capital Improvement Projects Tahoe City Golf Course Irrigation Replacement",
+    "auth": false
+  },
+  "Communitydonationprogram": {
+    "url": "/communitydonationprogram",
+    "designName": "Communitydonationprogram",
+    "auth": false
+  },
+  "Recreation_Programs": {
+    "url": "/recreation-programs",
+    "designName": "Recreation Programs",
+    "auth": false
+  },
+  "Parks_Facilities": {
+    "url": "/parks-facilities",
+    "designName": "Parks Facilities",
+    "auth": false
+  },
+  "Your_District_Finance_Finance_Reports": {
+    "url": "/your-district/finance/finance-reports",
+    "designName": "Your District Finance Finance Reports",
+    "auth": false
+  },
+  "Your_District_Engineering_Construction_Bid_Opportunities_Rfps": {
+    "url": "/your-district/engineering/construction-bid-opportunities-rfps",
+    "designName": "Your District Engineering Construction Bid Opportunities Rfps",
+    "auth": false
+  },
+  "District_Projects_Capital_Improvement_Projects_West_Lake_Tahoe_Regional_Water_Treatment_Plant": {
+    "url": "/district-projects/capital-improvement-projects/west-lake-tahoe-regional-water-treatment-plant",
+    "designName": "District Projects Capital Improvement Projects West Lake Tahoe Regional Water Treatment Plant",
+    "auth": false
+  },
+  "District_Projects_Capital_Improvement_Projects_Tahoe_Cedars_Water_System_Reconstruction_Project": {
+    "url": "/district-projects/capital-improvement-projects/tahoe-cedars-water-system-reconstruction-project",
+    "designName": "District Projects Capital Improvement Projects Tahoe Cedars Water System Reconstruction Project",
+    "auth": false
+  },
+  "Your_District_Public_Information": {
+    "url": "/your-district/public-information",
+    "designName": "Your District Public Information",
+    "auth": false
+  },
+  "Contact_Staff_Nid_525": {
+    "url": "/contact-staff?nid=525",
+    "designName": "Contact Staff Nid 525",
+    "auth": false
+  },
+  "Winterizingtips": {
+    "url": "/winterizingtips",
+    "designName": "Winterizingtips",
+    "auth": false
+  },
+  "Recreation_Activity_Guide": {
+    "url": "/recreation/activity-guide",
+    "designName": "Recreation Activity Guide",
+    "auth": false
+  },
+  "Finance": {
+    "url": "/finance",
+    "designName": "Finance",
+    "auth": false
+  },
+  "District_Newsletters": {
+    "url": "/district-newsletters",
+    "designName": "District Newsletters",
+    "auth": false
+  },
+  "Your_District_Ordinances": {
+    "url": "/your-district/ordinances",
+    "designName": "Your District Ordinances",
+    "auth": false
+  },
+  "Cip": {
+    "url": "/cip",
+    "designName": "Cip",
+    "auth": false
+  },
+  "Your_District_Public_Information_Public_Records_Request": {
+    "url": "/your-district/public-information/public-records-request",
+    "designName": "Your District Public Information Public Records Request",
+    "auth": false
+  },
+  "Ratestudy": {
+    "url": "/ratestudy",
+    "designName": "Ratestudy",
+    "auth": false
+  },
+  "Conservation": {
+    "url": "/conservation",
+    "designName": "Conservation",
+    "auth": false
+  },
+  "Your_District": {
+    "url": "/your-district",
+    "designName": "Your District",
+    "auth": false
+  },
+  "Faq": {
+    "url": "/faq",
+    "designName": "Faq",
+    "auth": false
+  },
+  "Utility_Services_Water_Regulations_Requirements": {
+    "url": "/utility-services/water/regulations-requirements",
+    "designName": "Utility Services Water Regulations Requirements",
+    "auth": false
+  },
+  "Board": {
+    "url": "/board",
+    "designName": "Board",
+    "auth": false
+  },
+  "Departments_Recreation": {
+    "url": "/departments/recreation",
+    "designName": "Departments Recreation",
+    "auth": false
+  },
+  "Change_Name_Andor_Address": {
+    "url": "/change-name-andor-address",
+    "designName": "Change Name Andor Address",
+    "auth": false
+  },
+  "District_Projects": {
+    "url": "/district-projects",
+    "designName": "District Projects",
+    "auth": false
+  },
+  "Rate_Assistance": {
+    "url": "/rate-assistance",
+    "designName": "Rate Assistance",
+    "auth": false
+  },
+  "Parks_Facilities_Department": {
+    "url": "/parks-facilities-department",
+    "designName": "Parks Facilities Department",
+    "auth": false
+  },
+  "Recreation_Special_Events": {
+    "url": "/recreation/special-events",
+    "designName": "Recreation Special Events",
+    "auth": false
+  },
+  "Your_District_Frequently_Asked_Questions_And_Important_Phone_Numbers": {
+    "url": "/your-district/frequently-asked-questions-and-important-phone-numbers",
+    "designName": "Your District Frequently Asked Questions And Important Phone Numbers",
+    "auth": false
+  },
+  "Winter": {
+    "url": "/winter",
+    "designName": "Winter",
+    "auth": false
+  },
+  "Your_District_Finance_Financial_Policies": {
+    "url": "/your-district/finance/financial-policies",
+    "designName": "Your District Finance Financial Policies",
+    "auth": false
+  },
+  "News_Events": {
+    "url": "/news-events",
+    "designName": "News Events",
+    "auth": false
+  },
+  "Long_Term_Financial_Planning": {
+    "url": "/long-term-financial-planning",
+    "designName": "Long Term Financial Planning",
+    "auth": false
+  },
+  "Sponsors": {
+    "url": "/sponsors",
+    "designName": "Sponsors",
+    "auth": false
+  },
+  "Boatramp": {
+    "url": "/boatramp",
+    "designName": "Boatramp",
+    "auth": false
+  },
+  "Water_Quality": {
+    "url": "/water-quality",
+    "designName": "Water Quality",
+    "auth": false
+  },
+  "District_Projects_Capital_Improvement_Projects_Rubicon_Water_System_Projects": {
+    "url": "/district-projects/capital-improvement-projects/rubicon-water-system-projects",
+    "designName": "District Projects Capital Improvement Projects Rubicon Water System Projects",
+    "auth": false
+  },
+  "Golf": {
+    "url": "/golf",
+    "designName": "Golf",
+    "auth": false
+  },
+  "Maps": {
+    "url": "/maps",
+    "designName": "Maps",
+    "auth": false
+  },
+  "Website_Accessibility": {
+    "url": "/website-accessibility",
+    "designName": "Website Accessibility",
+    "auth": false
+  },
+  "2023_Rate_Study_Infrastructure_Improvement_Charge": {
+    "url": "/2023-Rate-Study-Infrastructure-Improvement-Charge",
+    "designName": "2023 Rate Study Infrastructure Improvement Charge",
+    "auth": false
+  },
+  "Utility_Services_Permitsinspections": {
+    "url": "/utility-services/permitsinspections",
+    "designName": "Utility Services Permitsinspections",
+    "auth": false
+  },
+  "Utility_Services": {
+    "url": "/utility-services",
+    "designName": "Utility Services",
+    "auth": false
+  },
+  "District_Projects_Capital_Improvement_Projects_Madden_Creek_Water_System_Reconstruction_Project": {
+    "url": "/district-projects/capital-improvement-projects/madden-creek-water-system-reconstruction-project",
+    "designName": "District Projects Capital Improvement Projects Madden Creek Water System Reconstruction Project",
+    "auth": false
+  },
+  "Staff_Directory_Field_Staff_Department_Target_Id_All": {
+    "url": "/staff-directory?field_staff_department_target_id=All",
+    "designName": "Staff Directory Field Staff Department Target Id All",
+    "auth": false
+  },
+  "Your_District_Sb_272_Enterprise_System_Catalog": {
+    "url": "/your-district/sb-272-enterprise-system-catalog",
+    "designName": "Your District Sb 272 Enterprise System Catalog",
+    "auth": false
+  },
+  "District_Projects_Special_Projects": {
+    "url": "/district-projects/special-projects",
+    "designName": "District Projects Special Projects",
+    "auth": false
+  },
+  "District_Projects_Capital_Improvement_Projects_Multi_Use_Trail_Reconstruction_Project": {
+    "url": "/district-projects/capital-improvement-projects/multi-use-trail-reconstruction-project",
+    "designName": "District Projects Capital Improvement Projects Multi Use Trail Reconstruction Project",
+    "auth": false
+  },
+  "District_Projects_Capital_Improvement_Projects_Additional_Active_Projects": {
+    "url": "/district-projects/capital-improvement-projects/additional-active-projects",
+    "designName": "District Projects Capital Improvement Projects Additional Active Projects",
+    "auth": false
+  },
+  "Utility_Services_Pay_Your_Watersewer_Bill": {
+    "url": "/utility-services/pay-your-watersewer-bill",
+    "designName": "Utility Services Pay Your Watersewer Bill",
+    "auth": false
+  },
+  "Join_Our_Mailing_List": {
+    "url": "/join-our-mailing-list",
+    "designName": "Join Our Mailing List",
+    "auth": false
+  },
+  "Calculatewaterbill": {
+    "url": "/calculatewaterbill",
+    "designName": "Calculatewaterbill",
+    "auth": false
+  },
+  "Departments_Parks_Recreation": {
+    "url": "/departments/parks-recreation",
+    "designName": "Departments Parks Recreation",
+    "auth": false
+  },
+  "Utility_Services_Water_Cellular_Water_Meters": {
+    "url": "/utility-services/water/cellular-water-meters",
+    "designName": "Utility Services Water Cellular Water Meters",
+    "auth": false
+  },
+  "Utility_Services_Water_Calculate_Your_Residential_Water_Bill": {
+    "url": "/utility-services/water/calculate-your-residential-water-bill",
+    "designName": "Utility Services Water Calculate Your Residential Water Bill",
+    "auth": false
+  },
+  "Utility_Services_Utility_Rates": {
+    "url": "/utility-services/utility-rates",
+    "designName": "Utility Services Utility Rates",
+    "auth": false
+  },
+  "Utility_Services_Home_Sale_Property_Transfers_And_Escrow": {
+    "url": "/utility-services/home-sale-property-transfers-and-escrow",
+    "designName": "Utility Services Home Sale Property Transfers And Escrow",
+    "auth": false
+  },
+  "Node_911": {
+    "url": "/node/911",
+    "designName": "Node 911",
+    "auth": false
+  }
+}
